@@ -1,0 +1,28 @@
+{
+  "name": "aaas-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AaaS Product - Stealth MVP V2: B2B Assessment Platform with RAG-based MCQ Generation",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.2.4",
+    "rimraf": "^6.1.2",
+    "turbo": "^1.12.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "dependencies": {}
+}

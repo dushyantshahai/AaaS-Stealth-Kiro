@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Uploads (local dev only, production uses Supabase Storage)
+uploads/
+
+# Misc
+.DS_Store
+*.pem
+.claude/
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env
+.env*.local
+.env.production
+
+# Sensitive credential files
+vertex-ai-key.json
+*-key.json
+*-credentials.json
+service-account*.json
+
+# Debug files
+debug-*.js
+debug-*.txt
+nul
+
+# Vercel
+.vercel
+
+# Turbo
+.turbo
+
+# TypeScript
+*.tsbuildinfo
